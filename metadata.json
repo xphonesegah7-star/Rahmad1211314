@@ -1,0 +1,5 @@
+{
+  "name": "OLDA - Olah Data Siswa",
+  "description": "Aplikasi pengelolaan data siswa sekolah dengan fitur entri data, pengelompokan, dan pelaporan.",
+  "requestFramePermissions": []
+}
